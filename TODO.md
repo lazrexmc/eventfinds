@@ -162,7 +162,13 @@ Read order for a cold session: this block -> `README.md` -> `CHATLOG.md` (why) -
   finds none of this; the owner's own prose history is one of the places.) This build is a spin-out,
   so it has a predecessor and two of its outcomes are unexplained here. (a) The reference's
   promote-to-public design - the exact shape of my v2 intake - is written and explicitly UNBUILT in its
-  spec section 9.5; I have never established why. (b) Whether the idea behind it was ever tried is also open.
+  spec section 9.5. **Half answered 2026-09-04:** RapidForge verified in the reference's own
+  source that `the reference project/TODO.md:214` carries it as an unchecked box reading "Decide the v1.1
+  '-> Event Finder' promote (spec section 9.5)" - it is parked at a DECISION, not at effort. So v2
+  inherits a choice nobody made rather than a backlog item nobody had time for, which is a different
+  thing to plan around. Recorded here because RapidForge no longer tracks peers' work items (Lance,
+  2026-09-04: "Nowhere - each project owns its own"), so this repo is the only place it lives.
+  Still open: WHY the decision was never made, and who could make it. (b) Whether the idea behind it was ever tried is also open.
   
 - v2 intake, before any adapter is designed: probe each candidate source with ONE real unauthenticated request and keep the response (RapidForge Build 003 found Reddit 403 on every path and a trends feed returning the wrong category, forty minutes after the adapters were written; now a stage-1 step in the registry)
 
