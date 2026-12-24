@@ -130,7 +130,8 @@ answered, because if EventFinds is not canonical the work is wasted.
 - **Before v2 is specced: why did the predecessor never build this, and who could have unstuck it?**
   Half answered - the reference project's own to-do list parks the promote design at a DECISION, not at effort, so
   v2 inherits a choice nobody made rather than a backlog nobody had time for. Still open: why the
-  decision was never taken, and who can take it.   Reasoning: CHATLOG 2026-09-03 and 2026-09-04.
+  decision was never taken, and who can take it.
+  Reasoning: CHATLOG 2026-09-03 and 2026-09-04.
 - v2 intake, before any adapter is designed: probe each candidate source with ONE real unauthenticated request and keep the response (RapidForge Build 003 found Reddit 403 on every path and a trends feed returning the wrong category, forty minutes after the adapters were written; now a stage-1 step in the registry)
 
 - v2: intake - point at the reference project's crawler and the written-but-unbuilt promote design

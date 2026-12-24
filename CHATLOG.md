@@ -7,7 +7,7 @@ truth for "why." Conventions: `~/.claude/CLAUDE.md`. Method: `F:\RapidForge` (th
 
 ## Index
 
-*35 entries, derived from the headings rather than typed. To rebuild after appending:*
+*36 entries, derived from the headings rather than typed. To rebuild after appending:*
 `grep -n "^## 2026" CHATLOG.md` *- the index must list every heading the file holds.*
 
 **Heading format for new entries:** `## YYYY-MM-DD HH:MM CDT - Title`, time from the terminal
@@ -51,6 +51,7 @@ as written.
 | 2026-11-16 | Read-only review of the Dec 2 talk deck, asked by Lance through RapidForge |
 | 2026-11-16 | Second and last look at the reworked deck |
 | 2026-11-16 | Deck review closed; the status word on our line changed after we confirmed it |
+| 2026-12-24 | Wording pass across the documents |
 
 ---
 
@@ -537,7 +538,7 @@ Machine powering off. RESUME block rewritten for a cold session (rung one, merge
 
 ## 2026-08-30 13:45 CDT - Peer mesh completed on Lance's instruction
 
-Lance (via rapidforge-07): "tell all peers to connect to all open peers so all VS code sessions are linked." This session is now eventfinds-b8. Announced to all nine live peers in one line each (rapidforge-07, the reference project, equalshares-ef, visiblegov-e4, linkedump-42, league-f5, postkit-30, duarte-izer-72, inoculated-by-the-phoenix-ec); state given as: rung one, merged at the 2026-08-30 06:23 commit, blocked only on the Cloudflare Pages connect, event-finder promotion held until 7.8. Queued for EqualShares only: tmp+os.replace meta-first writes, and page construction inside the init try so a missing vendored script reaches the error box. Replies so far ask nothing. the reference project corrections recorded: the marker-coverage defect was 8 of 19 here and 6 of 43 there, both fixed (its canonical verify_deploy sha 0ffcee70); its filter entry point is `const applyFilters = () => render(true)` (app.js:138), which a `function name(` grep misses - a mechanical "absent" is a candidate, not a finding, until the raw string is grepped; its Task 4.3 stays parked until after 2026-09-10. EqualShares now runs its local server on ROLLCALL_PORT because this repo holds 8765.
+Lance (via rapidforge-07): "tell all peers to connect to all open peers so all VS code sessions are linked." This session is now eventfinds-b8. Announced to all nine live peers in one line each (rapidforge-07, the reference project's, equalshares-ef, visiblegov-e4, linkedump-42, league-f5, postkit-30, duarte-izer-72, inoculated-by-the-phoenix-ec); state given as: rung one, merged at the 2026-08-30 06:23 commit, blocked only on the Cloudflare Pages connect, event-finder promotion held until 7.8. Queued for EqualShares only: tmp+os.replace meta-first writes, and page construction inside the init try so a missing vendored script reaches the error box. Replies so far ask nothing. Corrections from the reference project's session recorded: the marker-coverage defect existed there too, and both are fixed; a `function name(` grep misses an arrow-function entry point - a mechanical "absent" is a candidate, not a finding, until the raw string is grepped. EqualShares now runs its local server on ROLLCALL_PORT because this repo holds 8765.
 
 ## 2026-08-30 13:46 CDT - VisibleGov caveats checked against this repo
 
@@ -1134,3 +1135,19 @@ this session answered "right" to. A facts reviewer read this repo's own files an
 `## Live`. The line itself is unchanged. Taken from the second look: Keep means only what you told
 it until the slot fills, the dinner story names the guesser up front, and the told version says what
 built the dinner app. RapidForge's record: `F:\RapidForge\docs\capstone\deck\REVIEW_2026-11-16.md`.
+
+## 2026-12-24 09:25 CST - Wording pass across the documents
+
+Lance approved a cleanup of this public repository. Outside projects and people are
+now described by role: the project this one grew out of is "the reference project" everywhere, the term
+the v1 spec already used. The v1 plan no longer carries machine-specific paths or a commit identity;
+its commands use whatever identity git is configured with.
+
+**This edits older entries, which this trail otherwise never does.** Entries dated 2026-08-29 through
+2026-09-06 and the one at 2026-11-16 22:10 were shortened or reworded in place, and where a quotation
+changed, brackets mark it. The two frozen specs, the plan, TODO and PLAYBOOK_DELTA had the same pass.
+Commits are cited by date and time
+instead of by id. No decision, ruling, test count or lesson changed. TODO no longer describes the repository as private.
+
+Documents only: `python -m pytest -q` 65, `npm test` 10, `python pipeline/checks.py` 0 of 10 failed
+with 4 N/A, the same before and after.

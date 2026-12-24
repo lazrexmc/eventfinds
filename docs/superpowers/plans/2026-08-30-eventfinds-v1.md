@@ -13,7 +13,7 @@
 ## Global Constraints
 
 - **No database, no server, no framework, no bundler, no LLM, no crawler, no accounts, no payments** (spec §1).
-- **Nothing shared with the reference project**: no key, project, data row, domain, brand; the strings `the reference project` and `event page` must not appear anywhere in this repo except this plan's attribution lines for the two third-party-style copies (spec §2 #15). Vendored Leaflet files and `verify_deploy.py` are copied **with attribution comments**; nothing else is copied.
+- **Nothing shared with the reference project**: no key, project, data row, domain, brand; its names must not appear in the product surface (spec §2 #15). Vendored Leaflet files and `verify_deploy.py` are copied **with attribution comments**; nothing else is copied.
 - **The publish gate is one predicate, `is_published()` in `pipeline/export.py`, and nowhere else.** `site/js/` must not contain the tokens `visibility`, `published`, `draft`, `retired` (gate G6).
 - **The CSV header is exactly the 18 columns in spec §4, in order.** No contact columns exist; a key containing `contact`, `email` or `phone` in `events.json` fails G7.
 - **Failure is not emptiness**: the export exits 1 and names the row; the page shows the error box naming the file. Zero published rows is a valid, honest state (`event_count: 0`).
@@ -1491,7 +1491,7 @@ if __name__ == "__main__":
 """verify_deploy.py - does the origin serve what git holds?
 
 Copied 2026-08-30 from the RapidForge `verify-deploy` code candidate (reference implementation:
-the the reference project project's tools/verify_deploy.py, stdlib, 2026-08-29). EventFinds is its second
+the reference project's tools/verify_deploy.py, stdlib, 2026-08-29). EventFinds is its second
 consumer. Only ORIGIN, MARKERS, HEADER_MARKERS, the User-Agent and the hint text differ.
 
 WHY. "Auto-deploys on push" is a sentence with no check; a Pages integration can die silently and
